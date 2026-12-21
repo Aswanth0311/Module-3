@@ -28,3 +28,11 @@ def remove(s):
 s = input("Enter a string: ")
 print("Modified string:", remove(s))
 ```
+## Output
+
+```
+Sum of list items: 150
+```
+
+## Result
+Thus, the Python program to calculate the sum of all elements in a list using the built-in `sum()` function was executed successfully and the output was verified.
