@@ -28,11 +28,14 @@ def remove(s):
 s = input("Enter a string: ")
 print("Modified string:", remove(s))
 ```
+
 ## Output
 
 ```
-Sum of list items: 150
+Enter a string: python
+Enter index to remove: 2
+Modified string: pyhon
 ```
 
 ## Result
-Thus, the Python program to calculate the sum of all elements in a list using the built-in `sum()` function was executed successfully and the output was verified.
+Thus, the Python program to accept a string and remove the character at the nth index was executed successfully and the output was verified.
